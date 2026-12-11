@@ -1,0 +1,75 @@
+{
+  "deckName": "Lando Blue (v2)",
+  "checks": [
+    {
+      "name": "T1 + Crédito (Drop 1)",
+      "type": "hypergeo",
+      "tag": "cost_1",
+      "cardsSeen": 6,
+      "minHits": 1,
+      "mulligan": true
+    },
+    {
+      "name": "Motor 4-4-4 — >=1 Drop 4 até T2 (8 cartas)",
+      "type": "hypergeo",
+      "tag": "cost_4",
+      "cardsSeen": 8,
+      "minHits": 1
+    },
+    {
+      "name": "Motor 4-4-4 — >=2 Drops 4 até T3 (10 cartas)",
+      "type": "hypergeo",
+      "tag": "cost_4",
+      "cardsSeen": 10,
+      "minHits": 2
+    },
+    {
+      "name": "Flexibilidade C3+C4 — >=3 até T4 (12 cartas)",
+      "type": "hypergeo",
+      "tag": "cost_3_4",
+      "cardsSeen": 12,
+      "minHits": 3
+    },
+    {
+      "name": "Owen Lars (Topo 5 no T1 — Unidades Force)",
+      "type": "top_k_conditional",
+      "tag": "force",
+      "k": 5
+    },
+    {
+      "name": "Vilania p/ Anakin até T5 (14 compradas + 3 Lando)",
+      "type": "hypergeo",
+      "tag": "villainy",
+      "cardsSeen": 17,
+      "minHits": 1
+    },
+    {
+      "name": "Bomba exata Custo 9 no Salto 6->9 (T5 / 14 cartas)",
+      "type": "hypergeo",
+      "tag": "cost_9",
+      "cardsSeen": 14,
+      "minHits": 1
+    },
+    {
+      "name": "Unidade Payoff C7-9 no Salto 6->9 (T5 / 14 cartas)",
+      "type": "hypergeo",
+      "tag": "payoff_7_9",
+      "cardsSeen": 14,
+      "minHits": 1
+    },
+    {
+      "name": "Risco de Travar Mão (>=3 Custo Efetivo 6+ em 6)",
+      "type": "hypergeo",
+      "tag": "cost_6_plus",
+      "cardsSeen": 6,
+      "minHits": 3
+    },
+    {
+      "name": "Risco de Excesso C5 (>=2 Custo 5 na mão inicial)",
+      "type": "hypergeo",
+      "tag": "cost_5",
+      "cardsSeen": 6,
+      "minHits": 2
+    }
+  ]
+}

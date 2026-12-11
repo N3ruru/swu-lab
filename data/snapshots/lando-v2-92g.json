@@ -1,0 +1,223 @@
+{
+  "meta": {
+    "deck": "lando-blue",
+    "version": "v2",
+    "label": "Acumulado 92 jogos (+9 jogos com v2: 6-3)",
+    "capturedAt": "2026-12-11"
+  },
+  "summary": {
+    "wins": 60,
+    "losses": 32,
+    "avgTurnsWin": 8.92,
+    "avgTurnsLoss": 10.06,
+    "avgResourcedWin": 9.2,
+    "avgResourcedLoss": 9.91,
+    "avgRemainingHpWin": 17.28,
+    "winsGoingFirst": 30,
+    "gamesGoingFirst": 49,
+    "winsGoingSecond": 30,
+    "gamesGoingSecond": 43
+  },
+  "cards": {
+    "Corona Four (ASH)": {
+      "drawn": 144,
+      "drawnW": 96,
+      "played": 23,
+      "playedW": 14,
+      "resourced": 108,
+      "resourcedW": 70,
+      "discarded": 11,
+      "discardedW": 8
+    },
+    "The Mandalorian (ASH)": {
+      "drawn": 153,
+      "drawnW": 96,
+      "played": 63,
+      "playedW": 40,
+      "resourced": 54,
+      "resourcedW": 34,
+      "discarded": 14,
+      "discardedW": 7
+    },
+    "Yoda (HMW)": {
+      "drawn": 195,
+      "drawnW": 117,
+      "played": 83,
+      "playedW": 44,
+      "resourced": 79,
+      "resourcedW": 52,
+      "discarded": 24,
+      "discardedW": 15
+    },
+    "Qui-Gon Jinn (HMW)": {
+      "drawn": 48,
+      "drawnW": 32,
+      "played": 11,
+      "playedW": 5,
+      "resourced": 15,
+      "resourcedW": 11,
+      "discarded": 7,
+      "discardedW": 6
+    },
+    "Sando Aqua Monster (HMW)": {
+      "drawn": 72,
+      "drawnW": 43,
+      "played": 34,
+      "playedW": 23,
+      "resourced": 14,
+      "resourcedW": 8,
+      "discarded": 9,
+      "discardedW": 5
+    },
+    "Yoda (IC27)": {
+      "drawn": 124,
+      "drawnW": 80,
+      "played": 41,
+      "playedW": 24,
+      "resourced": 66,
+      "resourcedW": 43,
+      "discarded": 19,
+      "discardedW": 10
+    },
+    "Ahsoka Tano (IC27)": {
+      "drawn": 108,
+      "drawnW": 72,
+      "played": 36,
+      "playedW": 25,
+      "resourced": 52,
+      "resourcedW": 33,
+      "discarded": 10,
+      "discardedW": 7
+    },
+    "Captain Rex (IC27)": {
+      "drawn": 85,
+      "drawnW": 50,
+      "played": 36,
+      "playedW": 24,
+      "resourced": 19,
+      "resourcedW": 7,
+      "discarded": 19,
+      "discardedW": 13
+    },
+    "Obi-Wan Kenobi (IC27)": {
+      "drawn": 46,
+      "drawnW": 34,
+      "played": 14,
+      "playedW": 10,
+      "resourced": 14,
+      "resourcedW": 12,
+      "discarded": 5,
+      "discardedW": 1
+    },
+    "Raddus (IC27)": {
+      "drawn": 91,
+      "drawnW": 58,
+      "played": 51,
+      "playedW": 32,
+      "resourced": 14,
+      "resourcedW": 9,
+      "discarded": 17,
+      "discardedW": 12
+    },
+    "No Glory, Only Results (JTL)": {
+      "drawn": 125,
+      "drawnW": 83,
+      "played": 41,
+      "playedW": 27,
+      "resourced": 35,
+      "resourcedW": 21,
+      "discarded": 24,
+      "discardedW": 17
+    },
+    "Lost and Forgotten (LAW)": {
+      "drawn": 85,
+      "drawnW": 58,
+      "played": 46,
+      "playedW": 26,
+      "resourced": 10,
+      "resourcedW": 6,
+      "discarded": 12,
+      "discardedW": 7
+    },
+    "Owen Lars (LOF)": {
+      "drawn": 127,
+      "drawnW": 84,
+      "played": 47,
+      "playedW": 31,
+      "resourced": 68,
+      "resourcedW": 47,
+      "discarded": 18,
+      "discardedW": 12
+    },
+    "Anakin Skywalker (LOF)": {
+      "drawn": 148,
+      "drawnW": 91,
+      "played": 53,
+      "playedW": 33,
+      "resourced": 27,
+      "resourcedW": 12,
+      "discarded": 11,
+      "discardedW": 9
+    },
+    "Galen Erso (SEC)": {
+      "drawn": 129,
+      "drawnW": 75,
+      "played": 69,
+      "playedW": 40,
+      "resourced": 42,
+      "resourcedW": 26,
+      "discarded": 15,
+      "discardedW": 7
+    },
+    "Bo-Katan Kryze (SEC)": {
+      "drawn": 152,
+      "drawnW": 92,
+      "played": 72,
+      "playedW": 44,
+      "resourced": 22,
+      "resourcedW": 13,
+      "discarded": 17,
+      "discardedW": 14
+    },
+    "Finn (IC27)": {
+      "drawn": 120,
+      "drawnW": 73,
+      "played": 54,
+      "playedW": 28,
+      "resourced": 44,
+      "resourcedW": 29,
+      "discarded": 23,
+      "discardedW": 13
+    },
+    "Kanan Jarrus (LAW)": {
+      "drawn": 133,
+      "drawnW": 86,
+      "played": 41,
+      "playedW": 28,
+      "resourced": 82,
+      "resourcedW": 51,
+      "discarded": 14,
+      "discardedW": 11
+    },
+    "Hyperspace Disaster (SEC)": {
+      "drawn": 83,
+      "drawnW": 56,
+      "played": 20,
+      "playedW": 14,
+      "resourced": 26,
+      "resourcedW": 19,
+      "discarded": 13,
+      "discardedW": 9
+    },
+    "Moisture Farmer (SHD)": {
+      "drawn": 68,
+      "drawnW": 41,
+      "played": 12,
+      "playedW": 6,
+      "resourced": 47,
+      "resourcedW": 29,
+      "discarded": 10,
+      "discardedW": 6
+    }
+  }
+}

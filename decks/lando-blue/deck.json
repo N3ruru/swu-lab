@@ -1,0 +1,302 @@
+{
+  "metadata": {
+    "name": "Lando Blue (v2)",
+    "format": "Premier",
+    "version": "2.0",
+    "notes": "Versão fechada pós-92 jogos: -1 Pre Vizsla, -1 Finn -> +1 Obi-Wan Kenobi, +1 Ahsoka Tano; Sideboard -1 Droid Laser Turret."
+  },
+  "leader": {
+    "name": "Lando Calrissian | Full Sabacc",
+    "count": 1
+  },
+  "base": {
+    "name": "Vigilance Base (30 HP)",
+    "count": 1
+  },
+  "deck": [
+    {
+      "name": "Owen Lars",
+      "set": "LOF",
+      "count": 3,
+      "cost": 1,
+      "effectiveCost": 1,
+      "tags": [
+        "cost_1",
+        "t1_play",
+        "owen"
+      ]
+    },
+    {
+      "name": "Moisture Farmer",
+      "set": "SHD",
+      "count": 2,
+      "cost": 1,
+      "effectiveCost": 1,
+      "tags": [
+        "cost_1",
+        "t1_play"
+      ]
+    },
+    {
+      "name": "Corona Four",
+      "set": "ASH",
+      "count": 3,
+      "cost": 2,
+      "effectiveCost": 2,
+      "tags": [
+        "cost_2",
+        "space"
+      ]
+    },
+    {
+      "name": "Yoda (HMW)",
+      "set": "HMW",
+      "count": 3,
+      "cost": 3,
+      "effectiveCost": 3,
+      "tags": [
+        "cost_3",
+        "cost_3_4",
+        "force"
+      ]
+    },
+    {
+      "name": "Yoda (IC27)",
+      "set": "IC27",
+      "count": 3,
+      "cost": 3,
+      "effectiveCost": 3,
+      "tags": [
+        "cost_3",
+        "cost_3_4",
+        "force"
+      ]
+    },
+    {
+      "name": "The Mandalorian",
+      "set": "ASH",
+      "count": 3,
+      "cost": 4,
+      "effectiveCost": 4,
+      "tags": [
+        "cost_4",
+        "cost_3_4"
+      ]
+    },
+    {
+      "name": "Kanan Jarrus",
+      "set": "LAW",
+      "count": 3,
+      "cost": 4,
+      "effectiveCost": 4,
+      "tags": [
+        "cost_4",
+        "cost_3_4",
+        "force"
+      ]
+    },
+    {
+      "name": "Galen Erso",
+      "set": "SEC",
+      "count": 3,
+      "cost": 4,
+      "effectiveCost": 4,
+      "tags": [
+        "cost_4",
+        "cost_3_4"
+      ]
+    },
+    {
+      "name": "Finn",
+      "set": "IC27",
+      "count": 2,
+      "cost": 4,
+      "effectiveCost": 4,
+      "tags": [
+        "cost_4",
+        "cost_3_4"
+      ]
+    },
+    {
+      "name": "Ahsoka Tano",
+      "set": "IC27",
+      "count": 3,
+      "cost": 5,
+      "effectiveCost": 5,
+      "tags": [
+        "cost_5",
+        "cost_5_plus",
+        "force"
+      ]
+    },
+    {
+      "name": "Qui-Gon Jinn",
+      "set": "HMW",
+      "count": 1,
+      "cost": 5,
+      "effectiveCost": 5,
+      "tags": [
+        "cost_5",
+        "cost_5_plus",
+        "force"
+      ]
+    },
+    {
+      "name": "Lost and Forgotten",
+      "set": "LAW",
+      "count": 2,
+      "cost": 6,
+      "effectiveCost": 6,
+      "tags": [
+        "cost_6_plus",
+        "cost_5_plus",
+        "removal"
+      ]
+    },
+    {
+      "name": "Anakin Skywalker",
+      "set": "LOF",
+      "count": 3,
+      "cost": 6,
+      "effectiveCost": 6,
+      "tags": [
+        "cost_6_plus",
+        "cost_5_plus",
+        "force"
+      ]
+    },
+    {
+      "name": "No Glory, Only Results",
+      "set": "JTL",
+      "count": 3,
+      "cost": 5,
+      "effectiveCost": 7,
+      "tags": [
+        "cost_6_plus",
+        "cost_5_plus",
+        "villainy",
+        "removal"
+      ]
+    },
+    {
+      "name": "Hyperspace Disaster",
+      "set": "SEC",
+      "count": 2,
+      "cost": 7,
+      "effectiveCost": 7,
+      "tags": [
+        "cost_6_plus",
+        "cost_5_plus",
+        "removal"
+      ]
+    },
+    {
+      "name": "Captain Rex",
+      "set": "IC27",
+      "count": 2,
+      "cost": 7,
+      "effectiveCost": 7,
+      "tags": [
+        "cost_6_plus",
+        "cost_5_plus",
+        "payoff_7_9"
+      ]
+    },
+    {
+      "name": "Obi-Wan Kenobi",
+      "set": "IC27",
+      "count": 2,
+      "cost": 8,
+      "effectiveCost": 8,
+      "tags": [
+        "cost_6_plus",
+        "cost_5_plus",
+        "force",
+        "payoff_7_9"
+      ]
+    },
+    {
+      "name": "Sando Aqua Monster",
+      "set": "HMW",
+      "count": 2,
+      "cost": 8,
+      "effectiveCost": 8,
+      "tags": [
+        "cost_6_plus",
+        "cost_5_plus",
+        "payoff_7_9"
+      ]
+    },
+    {
+      "name": "Raddus",
+      "set": "IC27",
+      "count": 2,
+      "cost": 9,
+      "effectiveCost": 9,
+      "tags": [
+        "cost_6_plus",
+        "cost_5_plus",
+        "cost_9",
+        "payoff_7_9",
+        "space"
+      ]
+    },
+    {
+      "name": "Bo-Katan Kryze",
+      "set": "SEC",
+      "count": 3,
+      "cost": 9,
+      "effectiveCost": 9,
+      "tags": [
+        "cost_6_plus",
+        "cost_5_plus",
+        "cost_9",
+        "payoff_7_9"
+      ]
+    }
+  ],
+  "sideboard": [
+    {
+      "name": "Lost and Forgotten",
+      "set": "LAW",
+      "count": 1,
+      "cost": 6
+    },
+    {
+      "name": "Qui-Gon Jinn",
+      "set": "HMW",
+      "count": 1,
+      "cost": 5
+    },
+    {
+      "name": "B-Wing Rearguard",
+      "set": "IC27",
+      "count": 2,
+      "cost": 4
+    },
+    {
+      "name": "Hyperspace Disaster",
+      "set": "SEC",
+      "count": 1,
+      "cost": 7
+    },
+    {
+      "name": "The Tree Remembers",
+      "set": "SEC",
+      "count": 2,
+      "cost": 4
+    },
+    {
+      "name": "Ryder Azadi",
+      "set": "ASH",
+      "count": 2,
+      "cost": 3
+    },
+    {
+      "name": "Pre Vizsla",
+      "set": "ASH",
+      "count": 1,
+      "cost": 8
+    }
+  ]
+}

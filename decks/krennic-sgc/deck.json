@@ -1,0 +1,194 @@
+{
+  "metadata": {
+    "name": "Director Krennic (Shield Generator Complex)",
+    "format": "Premier",
+    "version": "1.0",
+    "notes": "Meta de 90%+ pós-mulligan para 2 unidades no T1 (incluindo rota Krennic + When Defeated e Kijimi) + Ramp no T2."
+  },
+  "leader": {
+    "name": "Director Krennic | Amidst My Achievement",
+    "count": 1
+  },
+  "base": {
+    "name": "Shield Generator Complex",
+    "count": 1
+  },
+  "deck": [
+    {
+      "name": "Ant Droid",
+      "count": 3,
+      "cost": 1,
+      "effectiveCost": 1,
+      "tags": [
+        "drop_1",
+        "wd_1"
+      ]
+    },
+    {
+      "name": "Disposable B1",
+      "count": 3,
+      "cost": 1,
+      "effectiveCost": 1,
+      "tags": [
+        "drop_1",
+        "vanilla_1"
+      ]
+    },
+    {
+      "name": "Imperial Door Technician",
+      "count": 3,
+      "cost": 1,
+      "effectiveCost": 1,
+      "tags": [
+        "drop_1",
+        "wd_1"
+      ]
+    },
+    {
+      "name": "Reanimated Night Trooper",
+      "count": 2,
+      "cost": 1,
+      "effectiveCost": 1,
+      "tags": [
+        "drop_1",
+        "wd_1"
+      ]
+    },
+    {
+      "name": "Director Krennic | On the Verge of Greatness",
+      "count": 3,
+      "cost": 2,
+      "effectiveCost": 2,
+      "tags": [
+        "krennic"
+      ]
+    },
+    {
+      "name": "Kijimi Patrollers",
+      "count": 3,
+      "cost": 2,
+      "effectiveCost": 2,
+      "tags": [
+        "kijimi"
+      ]
+    },
+    {
+      "name": "Lifetree Caravan",
+      "count": 3,
+      "cost": 3,
+      "effectiveCost": 3,
+      "tags": [
+        "lifetree"
+      ]
+    },
+    {
+      "name": "Moff Gideon | Remnant Commander",
+      "count": 3,
+      "cost": 4,
+      "effectiveCost": 4,
+      "tags": [
+        "midgame"
+      ]
+    },
+    {
+      "name": "Expendable Mercenary",
+      "count": 3,
+      "cost": 3,
+      "effectiveCost": 3,
+      "tags": [
+        "mercenary"
+      ]
+    },
+    {
+      "name": "Imperial Armored Commando",
+      "count": 2,
+      "cost": 5,
+      "effectiveCost": 5,
+      "tags": [
+        "midgame"
+      ]
+    },
+    {
+      "name": "Koska Reeves | Warrior of Mandalore",
+      "count": 2,
+      "cost": 5,
+      "effectiveCost": 5,
+      "tags": [
+        "midgame"
+      ]
+    },
+    {
+      "name": "Emperor Palpatine | Consolidating Power",
+      "count": 3,
+      "cost": 6,
+      "effectiveCost": 6,
+      "tags": [
+        "top_end"
+      ]
+    },
+    {
+      "name": "No Glory, Only Results",
+      "count": 3,
+      "cost": 5,
+      "effectiveCost": 5,
+      "tags": [
+        "removal"
+      ]
+    },
+    {
+      "name": "Craving Power",
+      "count": 3,
+      "cost": 5,
+      "effectiveCost": 5,
+      "tags": [
+        "removal"
+      ]
+    },
+    {
+      "name": "Chimaera | A Frightening Reality",
+      "count": 3,
+      "cost": 8,
+      "effectiveCost": 8,
+      "tags": [
+        "top_end"
+      ]
+    },
+    {
+      "name": "First Light | Threatening Elegance",
+      "count": 1,
+      "cost": 7,
+      "effectiveCost": 7,
+      "tags": [
+        "top_end"
+      ]
+    },
+    {
+      "name": "Lawbringer | Shadow Over Lothal",
+      "count": 2,
+      "cost": 8,
+      "effectiveCost": 8,
+      "tags": [
+        "top_end"
+      ]
+    },
+    {
+      "name": "Pre Vizsla | Strong-Willed Ruler",
+      "count": 3,
+      "cost": 8,
+      "effectiveCost": 8,
+      "tags": [
+        "top_end"
+      ]
+    },
+    {
+      "name": "Trask Walker",
+      "count": 2,
+      "cost": 6,
+      "effectiveCost": 6,
+      "tags": [
+        "top_end"
+      ]
+    }
+  ],
+  "sideboard": []
+}

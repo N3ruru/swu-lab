@@ -1,0 +1,25 @@
+{
+  "deckName": "Director Krennic (Shield Generator Complex)",
+  "checks": [
+    {
+      "name": "Kijimi Patrollers na mão inicial",
+      "type": "hypergeo",
+      "tag": "kijimi",
+      "cardsSeen": 6,
+      "minHits": 1,
+      "mulligan": true
+    },
+    {
+      "name": "Expendable Mercenary até T2 (8 cartas)",
+      "type": "hypergeo",
+      "tag": "mercenary",
+      "cardsSeen": 8,
+      "minHits": 1
+    },
+    {
+      "name": "Combo T1 (2 Unidades) + Ramp T2 Condicional (Monte Carlo)",
+      "type": "monte_carlo_krennic",
+      "iterations": 300000
+    }
+  ]
+}

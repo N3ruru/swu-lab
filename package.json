@@ -1,0 +1,15 @@
+{
+  "name": "swu-lab",
+  "version": "1.0.0",
+  "type": "module",
+  "description": "Laboratório local de deckbuilding, cálculo probabilístico e telemetria SWUStats/Karabast para Star Wars: Unlimited",
+  "scripts": {
+    "analyze:lando": "node scripts/analyze-curve.js decks/lando-blue",
+    "analyze:krennic": "node scripts/analyze-curve.js decks/krennic-sgc",
+    "diff:lando": "node scripts/diff-snapshots.js data/snapshots/lando-v1-83g.json data/snapshots/lando-v2-92g.json",
+    "fetch:stats": "node scripts/fetch-swustats.js"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}

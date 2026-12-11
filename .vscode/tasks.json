@@ -1,0 +1,29 @@
+{
+  "version": "2.0.0",
+  "tasks": [
+    {
+      "label": "SWU: Analisar Curva (Lando Blue)",
+      "type": "shell",
+      "command": "npm run analyze:lando",
+      "problemMatcher": []
+    },
+    {
+      "label": "SWU: Analisar Curva (Krennic SGC)",
+      "type": "shell",
+      "command": "npm run analyze:krennic",
+      "problemMatcher": []
+    },
+    {
+      "label": "SWU: Diff Snapshots (Lando v1 -> v2)",
+      "type": "shell",
+      "command": "npm run diff:lando",
+      "problemMatcher": []
+    },
+    {
+      "label": "SWU: Baixar Snapshot do SWUStats",
+      "type": "shell",
+      "command": "npm run fetch:stats",
+      "problemMatcher": []
+    }
+  ]
+}
