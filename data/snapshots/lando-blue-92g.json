@@ -1,0 +1,519 @@
+{
+  "meta": {
+    "deck": "lando-blue",
+    "version": "92g",
+    "label": "Snapshot de 92 jogos (lando-blue)",
+    "capturedAt": "2026-12-11"
+  },
+  "summary": {
+    "wins": 60,
+    "losses": 32,
+    "avgTurnsWin": 8.92,
+    "avgTurnsLoss": 10.06,
+    "avgResourcedWin": 9.2,
+    "avgResourcedLoss": 9.91,
+    "avgRemainingHpWin": 17.28,
+    "winsGoingFirst": 30,
+    "gamesGoingFirst": 49,
+    "winsGoingSecond": 30,
+    "gamesGoingSecond": 43
+  },
+  "cards": {
+    "Corona Four (ASH)": {
+      "drawn": 144,
+      "drawnW": 96,
+      "played": 23,
+      "playedW": 14,
+      "resourced": 108,
+      "resourcedW": 70,
+      "discarded": 11,
+      "discardedW": 8
+    },
+    "The Mandalorian (ASH)": {
+      "drawn": 153,
+      "drawnW": 96,
+      "played": 63,
+      "playedW": 40,
+      "resourced": 54,
+      "resourcedW": 34,
+      "discarded": 14,
+      "discardedW": 7
+    },
+    "Yoda (HMW)": {
+      "drawn": 195,
+      "drawnW": 117,
+      "played": 83,
+      "playedW": 44,
+      "resourced": 79,
+      "resourcedW": 52,
+      "discarded": 24,
+      "discardedW": 15
+    },
+    "Qui-Gon Jinn (HMW)": {
+      "drawn": 48,
+      "drawnW": 32,
+      "played": 11,
+      "playedW": 5,
+      "resourced": 15,
+      "resourcedW": 11,
+      "discarded": 7,
+      "discardedW": 6
+    },
+    "Sando Aqua Monster (HMW)": {
+      "drawn": 72,
+      "drawnW": 43,
+      "played": 34,
+      "playedW": 23,
+      "resourced": 14,
+      "resourcedW": 8,
+      "discarded": 9,
+      "discardedW": 5
+    },
+    "Yoda (IC27)": {
+      "drawn": 124,
+      "drawnW": 80,
+      "played": 41,
+      "playedW": 24,
+      "resourced": 66,
+      "resourcedW": 43,
+      "discarded": 19,
+      "discardedW": 10
+    },
+    "Finn (IC27)": {
+      "drawn": 120,
+      "drawnW": 73,
+      "played": 54,
+      "playedW": 28,
+      "resourced": 44,
+      "resourcedW": 29,
+      "discarded": 23,
+      "discardedW": 13
+    },
+    "Ahsoka Tano (IC27)": {
+      "drawn": 108,
+      "drawnW": 72,
+      "played": 36,
+      "playedW": 25,
+      "resourced": 52,
+      "resourcedW": 33,
+      "discarded": 10,
+      "discardedW": 7
+    },
+    "Captain Rex (IC27)": {
+      "drawn": 85,
+      "drawnW": 50,
+      "played": 36,
+      "playedW": 24,
+      "resourced": 19,
+      "resourcedW": 7,
+      "discarded": 19,
+      "discardedW": 13
+    },
+    "Obi-Wan Kenobi (IC27)": {
+      "drawn": 46,
+      "drawnW": 34,
+      "played": 14,
+      "playedW": 10,
+      "resourced": 14,
+      "resourcedW": 12,
+      "discarded": 5,
+      "discardedW": 1
+    },
+    "Raddus (IC27)": {
+      "drawn": 91,
+      "drawnW": 58,
+      "played": 51,
+      "playedW": 32,
+      "resourced": 14,
+      "resourcedW": 9,
+      "discarded": 17,
+      "discardedW": 12
+    },
+    "No Glory, Only Results (JTL)": {
+      "drawn": 125,
+      "drawnW": 83,
+      "played": 41,
+      "playedW": 27,
+      "resourced": 35,
+      "resourcedW": 21,
+      "discarded": 24,
+      "discardedW": 17
+    },
+    "Kanan Jarrus (LAW)": {
+      "drawn": 133,
+      "drawnW": 86,
+      "played": 41,
+      "playedW": 28,
+      "resourced": 82,
+      "resourcedW": 51,
+      "discarded": 14,
+      "discardedW": 11
+    },
+    "Lost and Forgotten (LAW)": {
+      "drawn": 85,
+      "drawnW": 56,
+      "played": 46,
+      "playedW": 26,
+      "resourced": 10,
+      "resourcedW": 6,
+      "discarded": 12,
+      "discardedW": 7
+    },
+    "Owen Lars (LOF)": {
+      "drawn": 127,
+      "drawnW": 84,
+      "played": 47,
+      "playedW": 31,
+      "resourced": 68,
+      "resourcedW": 47,
+      "discarded": 18,
+      "discardedW": 12
+    },
+    "Anakin Skywalker (LOF)": {
+      "drawn": 148,
+      "drawnW": 91,
+      "played": 53,
+      "playedW": 33,
+      "resourced": 27,
+      "resourcedW": 12,
+      "discarded": 11,
+      "discardedW": 9
+    },
+    "Galen Erso (SEC)": {
+      "drawn": 129,
+      "drawnW": 75,
+      "played": 69,
+      "playedW": 40,
+      "resourced": 42,
+      "resourcedW": 26,
+      "discarded": 15,
+      "discardedW": 7
+    },
+    "Bo-Katan Kryze (SEC)": {
+      "drawn": 152,
+      "drawnW": 92,
+      "played": 72,
+      "playedW": 44,
+      "resourced": 22,
+      "resourcedW": 13,
+      "discarded": 17,
+      "discardedW": 14
+    },
+    "Hyperspace Disaster (SEC)": {
+      "drawn": 83,
+      "drawnW": 56,
+      "played": 20,
+      "playedW": 14,
+      "resourced": 28,
+      "resourcedW": 19,
+      "discarded": 13,
+      "discardedW": 9
+    },
+    "Moisture Farmer (SHD)": {
+      "drawn": 66,
+      "drawnW": 41,
+      "played": 12,
+      "playedW": 6,
+      "resourced": 47,
+      "resourcedW": 29,
+      "discarded": 10,
+      "discardedW": 6
+    }
+  },
+  "matchups": [
+    {
+      "leaderBase": "Doctor Hemlock, Emotion Has No Place Here / Red",
+      "wins": 3,
+      "losses": 6,
+      "games": 9
+    },
+    {
+      "leaderBase": "Mace Windu, Here With Backup / Red",
+      "wins": 5,
+      "losses": 2,
+      "games": 7
+    },
+    {
+      "leaderBase": "Lando Calrissian, Full Sabacc / Blue",
+      "wins": 1,
+      "losses": 5,
+      "games": 6
+    },
+    {
+      "leaderBase": "Boba Fett, Any Methods Necessary / Blue",
+      "wins": 0,
+      "losses": 5,
+      "games": 5
+    },
+    {
+      "leaderBase": "Bossk, Cruel Hunter / Red",
+      "wins": 0,
+      "losses": 4,
+      "games": 4
+    },
+    {
+      "leaderBase": "Mace Windu, Here With Backup / Blue",
+      "wins": 4,
+      "losses": 0,
+      "games": 4
+    },
+    {
+      "leaderBase": "Mother Talzin, Power Through Magick / Yellow · Force",
+      "wins": 2,
+      "losses": 1,
+      "games": 3
+    },
+    {
+      "leaderBase": "Darth Vader, Victor Squadron Leader / Yellow",
+      "wins": 1,
+      "losses": 2,
+      "games": 3
+    },
+    {
+      "leaderBase": "Qui-Gon Jinn, Student of the Living Force / Green · Force",
+      "wins": 2,
+      "losses": 0,
+      "games": 2
+    },
+    {
+      "leaderBase": "Darth Vader, No One to Stop Us / Green",
+      "wins": 1,
+      "losses": 1,
+      "games": 2
+    },
+    {
+      "leaderBase": "Wicket, Few Greater Battles to Fight / Green · Splash",
+      "wins": 0,
+      "losses": 2,
+      "games": 2
+    },
+    {
+      "leaderBase": "Kylo Ren, Supreme Leader / Yellow · Splash",
+      "wins": 2,
+      "losses": 0,
+      "games": 2
+    },
+    {
+      "leaderBase": "Wicket, Few Greater Battles to Fight / Green",
+      "wins": 2,
+      "losses": 0,
+      "games": 2
+    },
+    {
+      "leaderBase": "Lando Calrissian, Full Sabacc / Yellow",
+      "wins": 2,
+      "losses": 0,
+      "games": 2
+    },
+    {
+      "leaderBase": "Asajj Ventress, Bald and Beautiful / Red",
+      "wins": 2,
+      "losses": 0,
+      "games": 2
+    },
+    {
+      "leaderBase": "Admiral Piett, Commanding the Armada / Red",
+      "wins": 1,
+      "losses": 0,
+      "games": 1
+    },
+    {
+      "leaderBase": "Darth Maul, Mechanism of Menace / Red",
+      "wins": 1,
+      "losses": 0,
+      "games": 1
+    },
+    {
+      "leaderBase": "Greef Karga, Gracious Magistrate / Red",
+      "wins": 1,
+      "losses": 0,
+      "games": 1
+    },
+    {
+      "leaderBase": "Dedra Meero, Not Wasting Time / Blue",
+      "wins": 1,
+      "losses": 0,
+      "games": 1
+    },
+    {
+      "leaderBase": "Luke Skywalker, Hero of Yavin / Yellow · Splash",
+      "wins": 1,
+      "losses": 0,
+      "games": 1
+    },
+    {
+      "leaderBase": "Greef Karga, Gracious Magistrate / Green",
+      "wins": 1,
+      "losses": 0,
+      "games": 1
+    },
+    {
+      "leaderBase": "Director Krennic, Amidst My Achievement / Yellow",
+      "wins": 1,
+      "losses": 0,
+      "games": 1
+    },
+    {
+      "leaderBase": "Darth Sidious, There Is No Mercy / Yellow",
+      "wins": 1,
+      "losses": 0,
+      "games": 1
+    },
+    {
+      "leaderBase": "Boba Fett, Krayt's Claw Commander / Red",
+      "wins": 1,
+      "losses": 0,
+      "games": 1
+    },
+    {
+      "leaderBase": "Asajj Ventress, I Work Alone / Red",
+      "wins": 1,
+      "losses": 0,
+      "games": 1
+    },
+    {
+      "leaderBase": "Leia Organa, Someone Who Loves You / Blue · Splash",
+      "wins": 1,
+      "losses": 0,
+      "games": 1
+    },
+    {
+      "leaderBase": "Luke Skywalker, Hero of Yavin / Green",
+      "wins": 0,
+      "losses": 1,
+      "games": 1
+    },
+    {
+      "leaderBase": "Vane, Quarrelsome Pirate / Green",
+      "wins": 1,
+      "losses": 0,
+      "games": 1
+    },
+    {
+      "leaderBase": "Boba Fett, Krayt's Claw Commander / Yellow",
+      "wins": 1,
+      "losses": 0,
+      "games": 1
+    },
+    {
+      "leaderBase": "Ahsoka Tano, Trust in the Force / Yellow",
+      "wins": 1,
+      "losses": 0,
+      "games": 1
+    },
+    {
+      "leaderBase": "Vel Sartha, Aldhani Insurgent / Red",
+      "wins": 1,
+      "losses": 0,
+      "games": 1
+    },
+    {
+      "leaderBase": "Kylo Ren, Supreme Leader / Red",
+      "wins": 1,
+      "losses": 0,
+      "games": 1
+    },
+    {
+      "leaderBase": "Asajj Ventress, No Time For Regret / Red",
+      "wins": 1,
+      "losses": 0,
+      "games": 1
+    },
+    {
+      "leaderBase": "Qui-Gon Jinn, Student of the Living Force / Blue · Force",
+      "wins": 1,
+      "losses": 0,
+      "games": 1
+    },
+    {
+      "leaderBase": "Jar Jar Binks, Bombad General / Green · Splash",
+      "wins": 1,
+      "losses": 0,
+      "games": 1
+    },
+    {
+      "leaderBase": "Boba Fett, Any Methods Necessary / Green",
+      "wins": 1,
+      "losses": 0,
+      "games": 1
+    },
+    {
+      "leaderBase": "Obi-Wan Kenobi, Courage Makes Heroes / Yellow · Force",
+      "wins": 1,
+      "losses": 0,
+      "games": 1
+    },
+    {
+      "leaderBase": "Darth Sidious, There Is No Mercy / Green",
+      "wins": 1,
+      "losses": 0,
+      "games": 1
+    },
+    {
+      "leaderBase": "The Client, Please Lower Your Blaster / Yellow",
+      "wins": 1,
+      "losses": 0,
+      "games": 1
+    },
+    {
+      "leaderBase": "Mace Windu, Here With Backup / Red · Force",
+      "wins": 1,
+      "losses": 0,
+      "games": 1
+    },
+    {
+      "leaderBase": "Doctor Hemlock, Emotion Has No Place Here / Data Vault",
+      "wins": 1,
+      "losses": 0,
+      "games": 1
+    },
+    {
+      "leaderBase": "Mace Windu, Here With Backup / Vergence Temple",
+      "wins": 0,
+      "losses": 1,
+      "games": 1
+    },
+    {
+      "leaderBase": "Luke Skywalker, I Have to Face Him / Colossus",
+      "wins": 1,
+      "losses": 0,
+      "games": 1
+    },
+    {
+      "leaderBase": "Admiral Piett, Commanding the Armada / Data Vault",
+      "wins": 1,
+      "losses": 0,
+      "games": 1
+    },
+    {
+      "leaderBase": "Boba Fett, Any Methods Necessary / Lake Country",
+      "wins": 1,
+      "losses": 0,
+      "games": 1
+    },
+    {
+      "leaderBase": "Luke Skywalker, Hero of Yavin / Data Vault",
+      "wins": 1,
+      "losses": 0,
+      "games": 1
+    },
+    {
+      "leaderBase": "Lando Calrissian, Full Sabacc / Data Vault",
+      "wins": 2,
+      "losses": 1,
+      "games": 3
+    },
+    {
+      "leaderBase": "Obi-Wan Kenobi, Courage Makes Heroes / Vergence Temple",
+      "wins": 1,
+      "losses": 0,
+      "games": 1
+    },
+    {
+      "leaderBase": "Dedra Meero, Not Wasting Time / Colossus",
+      "wins": 1,
+      "losses": 1,
+      "games": 2
+    }
+  ]
+}
